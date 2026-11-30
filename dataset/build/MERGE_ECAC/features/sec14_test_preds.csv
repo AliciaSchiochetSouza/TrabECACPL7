@@ -1,0 +1,410 @@
+Audio_Song,Artist,Artist_norm,y_true,y_pred,prob_Q1,prob_Q2,prob_Q3,prob_Q4
+MT0009263768,George Strait,george strait,Q3,Q3,0.0,0.0,1.0,0.0
+MT0030214520,Gorilla Biscuits,gorilla biscuits,Q2,Q2,0.0,1.0,0.0,0.0
+MT0009005900,Merle Haggard ,merle haggard,Q1,Q1,1.0,0.0,0.0,0.0
+MT0000092637,Ella Fitzgerald,ella fitzgerald,Q3,Q3,0.0,0.0,1.0,0.0
+MT0000638634,Lenny Kravitz,lenny kravitz,Q4,Q1,0.6475723129686058,0.0,0.0599487840771549,0.2924789029542393
+MT0004400843,"Cure, The","cure, the",Q3,Q1,1.0,0.0,0.0,0.0
+MT0008953247,Bruce Springsteen,bruce springsteen,Q3,Q3,0.0,0.0,1.0,0.0
+MT0014953592,DMX ,dmx,Q2,Q2,0.0709923973640081,0.8718558497628635,0.05715175287312839,0.0
+MT0028698324,Linda Ronstadt,linda ronstadt,Q3,Q3,0.0,0.0,1.0,0.0
+A153-130,Irene Cara,irene cara,Q1,Q1,1.0,0.0,0.0,0.0
+MT0000091781,Marianne Faithfull,marianne faithfull,Q3,Q4,0.0,0.0,0.0,1.0
+MT0008891523,Bee Gees,bee gees,Q1,Q1,1.0,0.0,0.0,0.0
+MT0001638394,Natalie Cole,natalie cole,Q4,Q4,0.0,0.0,0.2477216070902319,0.7522783929097682
+MT0014974957,Slayer,slayer,Q2,Q2,0.0,1.0,0.0,0.0
+MT0007401605,Lamb of God,lamb of god,Q2,Q2,0.0,1.0,0.0,0.0
+MT0008046899,Toby Keith,toby keith,Q1,Q1,1.0,0.0,0.0,0.0
+MT0011391187,Albert Collins,albert collins,Q3,Q3,0.0,0.0,1.0,0.0
+MT0000685324,k.d. lang,k.d. lang,Q3,Q4,0.0,0.0,0.060025150264092456,0.9399748497359075
+MT0010100279,The Beatles,the beatles,Q1,Q1,1.0,0.0,0.0,0.0
+MT0002366291,Madonna,madonna,Q1,Q1,0.6032718826038261,0.0,0.0,0.39672811739617386
+MT0011924930,Mariah Carey,mariah carey,Q1,Q1,0.6002293848205789,0.0,0.0,0.3997706151794211
+MT0007412399,Sade,sade,Q3,Q3,0.0,0.0,1.0,0.0
+MT0004506984,Bee Gees,bee gees,Q1,Q1,1.0,0.0,0.0,0.0
+MT0001385947,RANDY TRAVIS,randy travis,Q3,Q4,0.23643819281767406,0.0,0.20812255394647564,0.5554392532358503
+MT0015599764,2XL,2xl,Q3,Q2,0.07546730298054301,0.5180258368247804,0.40650686019467647,0.0
+MT0001153847,Elvis Presley,elvis presley,Q1,Q1,1.0,0.0,0.0,0.0
+MT0004444570,Prince ,prince,Q1,Q1,0.9319955925242063,0.0,0.0680044074757937,0.0
+MT0002142155,Ella Fitzgerald,ella fitzgerald,Q3,Q3,0.0,0.0,1.0,0.0
+MT0014693814,Rosanne Cash,rosanne cash,Q3,Q3,0.0,0.0,1.0,0.0
+MT0006773580,Cryptopsy,cryptopsy,Q2,Q2,0.0,1.0,0.0,0.0
+MT0005409948,Talib Kweli,talib kweli,Q2,Q3,0.2207915486688524,0.29880235825605356,0.4804060930750941,0.0
+MT0004896738,Janet Jackson,janet jackson,Q1,Q1,1.0,0.0,0.0,0.0
+MT0009495284,Neil Diamond,neil diamond,Q3,Q3,0.0,0.0,1.0,0.0
+MT0002390941,Bob Dylan,bob dylan,Q3,Q3,0.0,0.0,1.0,0.0
+MT0002672499,The Isley Brothers,the isley brothers,Q1,Q1,1.0,0.0,0.0,0.0
+MT0000688312,The Stranglers,the stranglers,Q3,Q1,1.0,0.0,0.0,0.0
+MT0013924254,The Kinks,the kinks,Q1,Q1,1.0,0.0,0.0,0.0
+MT0027072382,Madonna,madonna,Q1,Q1,1.0,0.0,0.0,0.0
+MT0000082188,Elvis Costello,elvis costello,Q3,Q3,0.0,0.0,0.9337021674811862,0.06629783251881387
+MT0008690776,bob dylan,bob dylan,Q3,Q3,0.0,0.0,1.0,0.0
+MT0004683099,Chic,chic,Q1,Q1,1.0,0.0,0.0,0.0
+MT0000059269,Gene Autry,gene autry,Q3,Q3,0.0,0.0,1.0,0.0
+MT0001523435,Billie Holiday,billie holiday,Q3,Q3,0.0,0.0,1.0,0.0
+MT0008969183,New Order,new order,Q3,Q1,1.0,0.0,0.0,0.0
+MT0003440957,T. REX,t. rex,Q1,Q1,1.0,0.0,0.0,0.0
+MT0035316286,Porter Wagoner,porter wagoner,Q3,Q4,0.0,0.0,0.06300279005513418,0.9369972099448658
+MT0006919273,Vern Gosdin,vern gosdin,Q3,Q3,0.0,0.0,1.0,0.0
+MT0002239079,DMX,dmx,Q2,Q2,0.0,1.0,0.0,0.0
+MT0006400514,Leonard Cohen,leonard cohen,Q3,Q3,0.0,0.0,0.928329952495754,0.07167004750424594
+MT0000875199,R.E.M.,r.e.m.,Q3,Q3,0.0,0.0,1.0,0.0
+MT0006431184,bob dylan,bob dylan,Q1,Q1,0.8546326365184744,0.0,0.1453673634815256,0.0
+MT0004692456,Madonna,madonna,Q1,Q1,1.0,0.0,0.0,0.0
+MT0004489039,bob dylan,bob dylan,Q3,Q3,0.0,0.0,0.9321770658319802,0.06782293416801968
+MT0003117846,Anthrax,anthrax,Q2,Q2,0.0,1.0,0.0,0.0
+MT0034136847,Big Joe Williams,big joe williams,Q3,Q3,0.057322592679839725,0.0,0.9426774073201603,0.0
+MT0031996897,Rose Tattoo,rose tattoo,Q1,Q1,1.0,0.0,0.0,0.0
+MT0004910983,The Moody Blues,the moody blues,Q3,Q3,0.0,0.0,1.0,0.0
+MT0006196650,Van Morrison ,van morrison,Q1,Q1,1.0,0.0,0.0,0.0
+MT0011739779,Tom Jones,tom jones,Q1,Q1,1.0,0.0,0.0,0.0
+MT0012811141,Conway Twitty,conway twitty,Q3,Q3,0.0,0.0,1.0,0.0
+MT0003352308,Motï¿½rhead,moti¿1⁄2rhead,Q3,Q3,0.0,0.0,1.0,0.0
+MT0002351905,Garth Brooks,garth brooks,Q1,Q1,1.0,0.0,0.0,0.0
+MT0008211502,T. REX,t. rex,Q1,Q1,0.8766148616753004,0.12338513832469962,0.0,0.0
+MT0000753074,Louis Armstrong,louis armstrong,Q4,Q4,0.0,0.0,0.11504053465486298,0.884959465345137
+MT0003402994,Christina Aguilera,christina aguilera,Q1,Q1,0.5853582873109616,0.41464171268903843,0.0,0.0
+MT0012521149,Marvin Gaye,marvin gaye,Q1,Q1,1.0,0.0,0.0,0.0
+MT0000540286,Louis Armstrong,louis armstrong,Q1,Q1,0.6510546911659367,0.0,0.0,0.3489453088340633
+MT0006522591,Bruce Springsteen,bruce springsteen,Q3,Q3,0.0,0.0,1.0,0.0
+MT0001369981,Billie Holiday,billie holiday,Q3,Q3,0.0,0.0,1.0,0.0
+MT0009619048,H.I.M.,h.i.m.,Q3,Q3,0.0,0.0,0.7087968602145951,0.2912031397854049
+MT0001372070,Roger Miller,roger miller,Q3,Q3,0.0,0.0,1.0,0.0
+MT0014703649,2Pac,2pac,Q2,Q2,0.0,1.0,0.0,0.0
+MT0002225477,Mobb Deep,mobb deep,Q2,Q3,0.0,0.0,1.0,0.0
+MT0000534539,Anthony Newley,anthony newley,Q3,Q3,0.0,0.0,0.783028983765289,0.21697101623471113
+MT0002714093,Reba McEntire,reba mcentire,Q3,Q3,0.0,0.0,1.0,0.0
+MT0007057303,Mariah Carey,mariah carey,Q1,Q1,1.0,0.0,0.0,0.0
+MT0007410187,The Ink Spots,the ink spots,Q3,Q3,0.0,0.0,1.0,0.0
+MT0004772896,Vince Gill,vince gill,Q3,Q3,0.0,0.0,1.0,0.0
+MT0000603187,Peter Gabriel,peter gabriel,Q3,Q3,0.0,0.0,1.0,0.0
+MT0014439055,Static-X,static-x,Q2,Q2,0.0,1.0,0.0,0.0
+MT0002532237,Spike Jones,spike jones,Q1,Q1,0.9448270870398825,0.0,0.0,0.05517291296011754
+MT0010290775,bob dylan,bob dylan,Q4,Q1,0.8318317573146945,0.0,0.16816824268530547,0.0
+MT0028617657,Barbra Streisand,barbra streisand,Q1,Q1,1.0,0.0,0.0,0.0
+MT0001509615,Paul Simon,paul simon,Q3,Q3,0.0,0.0,1.0,0.0
+MT0000105492,Whitney Houston,whitney houston,Q1,Q3,0.0,0.0,1.0,0.0
+MT0007859380,Bobby McFerrin,bobby mcferrin,Q1,Q1,1.0,0.0,0.0,0.0
+MT0000293345,Queensrï¿½che,queensri¿1⁄2che,Q3,Q1,1.0,0.0,0.0,0.0
+MT0001202986,Elvis Presley,elvis presley,Q1,Q1,0.9424961505899985,0.0,0.0,0.05750384941000153
+MT0028081047,Venom,venom,Q2,Q2,0.0,1.0,0.0,0.0
+MT0001277283,Alice in Chains,alice in chains,Q3,Q3,0.0,0.0,1.0,0.0
+MT0003025373,Jocelyn Brown,jocelyn brown,Q1,Q1,1.0,0.0,0.0,0.0
+MT0000310204,Marvin Gaye,marvin gaye,Q1,Q1,1.0,0.0,0.0,0.0
+MT0015026293,The Chipmunks,the chipmunks,Q4,Q4,0.0,0.0,0.0,1.0
+MT0007766156,Rachelle Ferrell,rachelle ferrell,Q4,Q3,0.07763246656574997,0.0,0.7791111741430186,0.14325635929123143
+MT0001934726,Jimmy  Reed,jimmy reed,Q3,Q3,0.0,0.0,1.0,0.0
+MT0000456939,Blindside,blindside,Q2,Q2,0.0,1.0,0.0,0.0
+A077-122,Kool & the Gang,kool & the gang,Q1,Q1,1.0,0.0,0.0,0.0
+MT0007433643,Otis Redding,otis redding,Q4,Q3,0.0,0.0,1.0,0.0
+MT0010392442,Billie Holiday,billie holiday,Q1,Q1,0.9315322154008409,0.0,0.0,0.06846778459915909
+MT0001673884,Jon Hendricks,jon hendricks,Q3,Q3,0.0,0.0,1.0,0.0
+MT0000091401,Carl Perkins,carl perkins,Q1,Q1,1.0,0.0,0.0,0.0
+MT0002060109,k.d. lang,k.d. lang,Q3,Q3,0.0,0.0,1.0,0.0
+MT0003542756,Ella Fitzgerald,ella fitzgerald,Q3,Q3,0.0,0.0,1.0,0.0
+MT0028577920,Split Enz,split enz,Q3,Q3,0.0,0.0,0.8465247560695519,0.15347524393044795
+MT0005001966,Dead Can Dance,dead can dance,Q3,Q3,0.23076894818359886,0.0,0.7692310518164012,0.0
+MT0011503204,Jennifer Lopez,jennifer lopez,Q1,Q1,1.0,0.0,0.0,0.0
+MT0005155949,Carmen McRae,carmen mcrae,Q3,Q4,0.0,0.0,0.0,1.0
+MT0000119987,Fergie,fergie,Q1,Q1,1.0,0.0,0.0,0.0
+MT0008029439,Toby Keith,toby keith,Q1,Q1,1.0,0.0,0.0,0.0
+MT0032332758,Monrose,monrose,Q1,Q1,1.0,0.0,0.0,0.0
+MT0001594582,Maria Muldaur,maria muldaur,Q4,Q4,0.0,0.0,0.4442845299372482,0.5557154700627517
+MT0000044741,Little Walter,little walter,Q3,Q3,0.0,0.0,1.0,0.0
+MT0000714708,Madonna,madonna,Q1,Q1,1.0,0.0,0.0,0.0
+MT0007644103,Al Green,al green,Q1,Q3,0.0,0.0,1.0,0.0
+MT0001189913,Kay Kyser,kay kyser,Q1,Q3,0.0,0.0,1.0,0.0
+MT0003420996,Roberta Flack,roberta flack,Q3,Q4,0.0,0.0,0.3500248917922203,0.6499751082077797
+MT0000853072,Tom Waits,tom waits,Q3,Q3,0.0,0.0,1.0,0.0
+MT0007659703,The Exploited,the exploited,Q2,Q2,0.0,1.0,0.0,0.0
+MT0005387539,DDT,ddt,Q2,Q2,0.0,1.0,0.0,0.0
+MT0001194164,Bob Dylan,bob dylan,Q3,Q3,0.0,0.0,0.8674694862956863,0.1325305137043136
+MT0001032211,The Fall,the fall,Q4,Q3,0.0,0.0,1.0,0.0
+MT0010753520,Black Sabbath,black sabbath,Q3,Q3,0.0,0.0,1.0,0.0
+A103-99,Lisa Marie Presley,lisa marie presley,Q2,Q2,0.1411900701648702,0.7942535654673782,0.06455636436775157,0.0
+MT0009188643,Steel Pulse,steel pulse,Q1,Q1,1.0,0.0,0.0,0.0
+MT0026898936,Sloppy Seconds,sloppy seconds,Q2,Q2,0.0,1.0,0.0,0.0
+MT0010611876,Stevie Wonder,stevie wonder,Q1,Q1,1.0,0.0,0.0,0.0
+A137-153,Katie Melua,katie melua,Q4,Q3,0.07369009230809327,0.0,0.6406325995299332,0.28567730816197345
+MT0010375510,Gregory Isaacs,gregory isaacs,Q3,Q1,0.9273520726531758,0.0,0.0,0.0726479273468243
+MT0008999898,Lead Belly,lead belly,Q3,Q3,0.0,0.0,1.0,0.0
+MT0002014752,Norah Jones,norah jones,Q4,Q3,0.0,0.0,1.0,0.0
+MT0011922905,Paul Simon,paul simon,Q4,Q1,0.46001795951989816,0.0,0.3608394889707028,0.17914255150939898
+MT0030484925,Van Morrison,van morrison,Q1,Q1,1.0,0.0,0.0,0.0
+MT0001661022,les brown,les brown,Q4,Q4,0.0,0.0,0.0,1.0
+MT0006171393,Laurie Anderson,laurie anderson,Q3,Q3,0.0,0.0,1.0,0.0
+MT0001104467,Rosanne Cash,rosanne cash,Q3,Q3,0.0,0.0,1.0,0.0
+MT0005752234,Tracy Byrd,tracy byrd,Q1,Q1,1.0,0.0,0.0,0.0
+MT0002485672,Fennesz,fennesz,Q3,Q3,0.0,0.0,1.0,0.0
+A004,johnny cash,johnny cash,Q3,Q3,0.0,0.0,1.0,0.0
+MT0000670865,Page France,page france,Q4,Q3,0.06546187866400772,0.0,0.9345381213359923,0.0
+MT0012030545,Ice Cube,ice cube,Q2,Q2,0.0,1.0,0.0,0.0
+MT0000315392,Michael Franks ,michael franks,Q3,Q1,0.7000442646746334,0.0,0.29995573532536646,0.0
+MT0001757676,Spike Jones,spike jones,Q1,Q1,0.8478614218278155,0.0,0.06745034143503481,0.08468823673714979
+MT0012844418,Conway Twitty,conway twitty,Q3,Q3,0.0,0.0,1.0,0.0
+MT0005625762,Big Tymers,big tymers,Q1,Q1,1.0,0.0,0.0,0.0
+MT0000277633,Bruce Springsteen,bruce springsteen,Q3,Q3,0.0,0.0,1.0,0.0
+MT0000185601,OutKast,outkast,Q1,Q1,1.0,0.0,0.0,0.0
+MT0030160582,The Last Poets,the last poets,Q2,Q2,0.0,1.0,0.0,0.0
+MT0003362542,Fabolous,fabolous,Q3,Q3,0.0,0.0,1.0,0.0
+MT0000252574,Rod Stewart,rod stewart,Q1,Q1,1.0,0.0,0.0,0.0
+MT0012639323,The Kinks,the kinks,Q1,Q1,1.0,0.0,0.0,0.0
+MT0003570082,Bunny Lee,bunny lee,Q1,Q1,1.0,0.0,0.0,0.0
+MT0028241237,Madonna,madonna,Q1,Q1,1.0,0.0,0.0,0.0
+MT0015511866,Steven Curtis Chapman,steven curtis chapman,Q1,Q1,0.6986674174111146,0.0,0.0,0.3013325825888853
+MT0003965796,Gloria  Estefan,gloria estefan,Q1,Q1,1.0,0.0,0.0,0.0
+MT0004087145,Despised Icon,despised icon,Q2,Q2,0.0,1.0,0.0,0.0
+MT0000441552,Gatsbys American Dream,gatsbys american dream,Q2,Q2,0.0,1.0,0.0,0.0
+MT0028813196,Lyfe Jennings,lyfe jennings,Q4,Q1,0.7072043363144178,0.0,0.2927956636855821,0.0
+MT0000315363,Chuck Berry,chuck berry,Q1,Q1,1.0,0.0,0.0,0.0
+MT0000027422,Genesis,genesis,Q3,Q4,0.0,0.0,0.0508062066954861,0.9491937933045138
+MT0000103874,The Oak Ridge Boys,the oak ridge boys,Q1,Q1,1.0,0.0,0.0,0.0
+MT0026999750,Elton John,elton john,Q1,Q1,1.0,0.0,0.0,0.0
+MT0012334245,Daryl Hall & John Oates,daryl hall & john oates,Q1,Q1,1.0,0.0,0.0,0.0
+MT0012438211,Venom,venom,Q2,Q2,0.0,1.0,0.0,0.0
+MT0006188933,bob dylan,bob dylan,Q1,Q3,0.0,0.0,1.0,0.0
+MT0013161246,The Sir Douglas Quintet + 2,the sir douglas quintet + 2,Q3,Q3,0.0,0.0,1.0,0.0
+MT0010065680,Flo Rida,flo rida,Q1,Q1,1.0,0.0,0.0,0.0
+MT0000175597,Leonard Cohen,leonard cohen,Q3,Q3,0.0,0.0,0.683544875726433,0.3164551242735671
+MT0000040773,The Andrews Sisters,the andrews sisters,Q1,Q1,1.0,0.0,0.0,0.0
+MT0004943985,The Beach Boys,the beach boys,Q1,Q1,1.0,0.0,0.0,0.0
+MT0011741035,New Order,new order,Q3,Q3,0.0,0.0,1.0,0.0
+MT0013751364,N.W.A,n.w.a,Q2,Q2,0.0,1.0,0.0,0.0
+MT0004287283,Jimmy  Reed,jimmy reed,Q3,Q3,0.0,0.0,1.0,0.0
+MT0002595792,Spike Jones,spike jones,Q1,Q1,0.5761245001636048,0.0,0.0,0.4238754998363951
+MT0000789330,Mastodon,mastodon,Q2,Q2,0.0,1.0,0.0,0.0
+MT0013350034,Fred Astaire,fred astaire,Q1,Q1,0.5943351094662782,0.0,0.0,0.40566489053372173
+MT0011869625,The Modern Lovers,the modern lovers,Q1,Q1,1.0,0.0,0.0,0.0
+MT0000095414,Nelly Furtado,nelly furtado,Q3,Q3,0.0,0.0,0.8459112977360133,0.15408870226398674
+MT0010261588,The Beatles,the beatles,Q1,Q4,0.2618873192673896,0.0,0.0,0.7381126807326104
+MT0001810607,Ziggy Marley,ziggy marley,Q3,Q3,0.34645329470493613,0.0,0.653546705295064,0.0
+MT0003343422,Ella Fitzgerald,ella fitzgerald,Q3,Q3,0.0,0.0,1.0,0.0
+MT0014804830,The Comsat Angels,the comsat angels,Q3,Q3,0.0,0.0,1.0,0.0
+MT0010739708,Len Cariou,len cariou,Q3,Q3,0.0,0.0,1.0,0.0
+MT0003272904,Brooks & Dunn,brooks & dunn,Q3,Q3,0.0,0.0,1.0,0.0
+MT0002177145,Paul McCartney,paul mccartney,Q1,Q1,1.0,0.0,0.0,0.0
+MT0007136180,Weird Al Yankovic,weird al yankovic,Q1,Q1,1.0,0.0,0.0,0.0
+MT0018651126,Lila Downs,lila downs,Q1,Q1,1.0,0.0,0.0,0.0
+MT0000151451,The Pogues,the pogues,Q4,Q1,1.0,0.0,0.0,0.0
+MT0011928183,Elvis Presley,elvis presley,Q1,Q1,0.6870024831845524,0.0,0.0,0.3129975168154476
+MT0004609722,Charlie Poole & the North Carolina Ramblers,charlie poole & the north carolina ramblers,Q3,Q3,0.0,0.0,1.0,0.0
+MT0013795989,beastie boys,beastie boys,Q1,Q1,1.0,0.0,0.0,0.0
+MT0000446304,Michael Franks,michael franks,Q3,Q3,0.0,0.0,1.0,0.0
+MT0007013069,Sparks,sparks,Q1,Q1,1.0,0.0,0.0,0.0
+MT0008734186,Slayer,slayer,Q2,Q2,0.0,1.0,0.0,0.0
+MT0001634305,Sonic Youth,sonic youth,Q3,Q2,0.0,1.0,0.0,0.0
+MT0026985012,Ice Cube,ice cube,Q2,Q2,0.0,1.0,0.0,0.0
+MT0000268576,Eric Clapton,eric clapton,Q3,Q3,0.0,0.0,1.0,0.0
+MT0000255724,Danny Elfman,danny elfman,Q3,Q3,0.13682559456486285,0.0,0.8631744054351371,0.0
+MT0005265641,Beenie Man,beenie man,Q1,Q1,0.9117309275102009,0.08826907248979918,0.0,0.0
+MT0035332835,Disincarnate,disincarnate,Q2,Q2,0.0,1.0,0.0,0.0
+MT0011808566,Bruce Springsteen,bruce springsteen,Q1,Q1,1.0,0.0,0.0,0.0
+MT0008972801,Shakira,shakira,Q1,Q1,1.0,0.0,0.0,0.0
+A025,DMX,dmx,Q2,Q2,0.0,1.0,0.0,0.0
+MT0009010830,Shakira,shakira,Q1,Q1,1.0,0.0,0.0,0.0
+MT0033958450,The Beach Boys,the beach boys,Q1,Q1,0.9273249118385428,0.0,0.0,0.07267508816145712
+A019,The Beach Boys,the beach boys,Q1,Q1,1.0,0.0,0.0,0.0
+MT0004240748,Slapshot,slapshot,Q2,Q2,0.0,1.0,0.0,0.0
+MT0000570966,Lou Reed,lou reed,Q3,Q3,0.0,0.0,1.0,0.0
+MT0017971951,Janet Jackson ,janet jackson,Q1,Q1,1.0,0.0,0.0,0.0
+MT0005963165,Depeche Mode,depeche mode,Q3,Q1,0.8300753420824095,0.0,0.16992465791759043,0.0
+MT0001453285,Marvin Gaye,marvin gaye,Q3,Q3,0.0,0.0,0.7621830839635274,0.23781691603647256
+A146-118,The Beatles,the beatles,Q1,Q1,1.0,0.0,0.0,0.0
+MT0000185453,Ella Fitzgerald,ella fitzgerald,Q3,Q3,0.0,0.0,1.0,0.0
+MT0004963809,The Jam,the jam,Q4,Q3,0.0,0.0,1.0,0.0
+MT0005656534,Nat King Cole,nat king cole,Q4,Q4,0.0,0.0,0.0,1.0
+MT0001521543,Elmore James,elmore james,Q1,Q1,1.0,0.0,0.0,0.0
+MT0006410285,Peter Tosh,peter tosh,Q3,Q3,0.16488366383794312,0.0,0.691699718998413,0.1434166171636439
+MT0000721873,Mariah Carey,mariah carey,Q1,Q1,1.0,0.0,0.0,0.0
+MT0002602057,JFA,jfa,Q2,Q2,0.06742721052319713,0.9325727894768029,0.0,0.0
+A094-110,Chic,chic,Q1,Q1,1.0,0.0,0.0,0.0
+MT0033226848,Sneaker Pimps,sneaker pimps,Q3,Q3,0.0,0.0,1.0,0.0
+MT0028627699,Marvin Gaye,marvin gaye,Q1,Q1,1.0,0.0,0.0,0.0
+MT0007886392,Bobby McFerrin,bobby mcferrin,Q1,Q1,1.0,0.0,0.0,0.0
+MT0000992846,Barenaked Ladies,barenaked ladies,Q1,Q1,0.7588822387377657,0.07933220547162469,0.1617855557906096,0.0
+MT0010751134,Emmylou Harris,emmylou harris,Q3,Q3,0.0,0.0,1.0,0.0
+MT0007556029,Harry Belafonte,harry belafonte,Q4,Q3,0.0,0.0,1.0,0.0
+MT0000688115,Barbra Streisand,barbra streisand,Q3,Q3,0.0,0.0,0.8608941270472634,0.13910587295273652
+MT0013906090,The Kinks,the kinks,Q1,Q1,1.0,0.0,0.0,0.0
+MT0034574251,Richard Thompson,richard thompson,Q3,Q3,0.0,0.0,0.8472262545843466,0.15277374541565328
+MT0003044417,Paul McCartney,paul mccartney,Q1,Q1,1.0,0.0,0.0,0.0
+MT0005241287,Megadeth,megadeth,Q2,Q3,0.0,0.0,1.0,0.0
+MT0006039798,Reba McEntire,reba mcentire,Q3,Q1,0.6848989144265736,0.0,0.3151010855734265,0.0
+MT0003175531,David Bowie,david bowie,Q1,Q1,1.0,0.0,0.0,0.0
+MT0012014382,George Michael,george michael,Q1,Q1,1.0,0.0,0.0,0.0
+MT0000875520,Led Zeppelin,led zeppelin,Q1,Q1,1.0,0.0,0.0,0.0
+A062-170,Iron Maiden,iron maiden,Q2,Q2,0.0,1.0,0.0,0.0
+MT0011999773,Janet Jackson ,janet jackson,Q1,Q1,1.0,0.0,0.0,0.0
+MT0009169626,Simon Joyner,simon joyner,Q3,Q3,0.0,0.0,0.8396751238852888,0.16032487611471125
+MT0000851865,bing crosby,bing crosby,Q1,Q1,1.0,0.0,0.0,0.0
+MT0009206381,Bee Gees,bee gees,Q1,Q1,0.7537269917469236,0.0,0.24627300825307652,0.0
+MT0001980613,Jonathan Edwards,jonathan edwards,Q4,Q3,0.0,0.0,1.0,0.0
+MT0000192982,johnny cash,johnny cash,Q3,Q3,0.0,0.0,1.0,0.0
+MT0008863436,mastodon,mastodon,Q2,Q2,0.0,1.0,0.0,0.0
+MT0000766316,Gene Vincent,gene vincent,Q1,Q1,1.0,0.0,0.0,0.0
+MT0000747666,Diana Ross,diana ross,Q3,Q3,0.17471214446586172,0.0,0.6788134406697222,0.14647441486441612
+MT0011916674,The Nitty Gritty Dirt Band,the nitty gritty dirt band,Q1,Q1,0.6620186448584793,0.0,0.0,0.3379813551415207
+MT0010883435,Marvin Gaye,marvin gaye,Q1,Q1,1.0,0.0,0.0,0.0
+MT0000764951,Billie Holiday,billie holiday,Q3,Q3,0.0,0.0,1.0,0.0
+MT0014118699,The Mills Brothers,the mills brothers,Q3,Q3,0.0,0.0,1.0,0.0
+MT0009174874,Megadeth,megadeth,Q2,Q2,0.0,0.5569715128940561,0.4430284871059439,0.0
+MT0005115042,Jimmy  Reed,jimmy reed,Q3,Q3,0.0,0.0,0.8620221297355247,0.13797787026447525
+MT0003663435,Eric Clapton,eric clapton,Q1,Q1,1.0,0.0,0.0,0.0
+MT0000950090,Annie Lennox,annie lennox,Q3,Q3,0.0,0.0,1.0,0.0
+MT0001298241,Lou Reed,lou reed,Q3,Q3,0.0,0.0,1.0,0.0
+MT0010310899,Slayer,slayer,Q2,Q2,0.0,1.0,0.0,0.0
+MT0027535695,Dolly Parton,dolly parton,Q1,Q1,1.0,0.0,0.0,0.0
+MT0005404111,John Hiatt,john hiatt,Q1,Q1,1.0,0.0,0.0,0.0
+MT0003791678,Electric Light Orchestra,electric light orchestra,Q1,Q1,1.0,0.0,0.0,0.0
+MT0001518335,Trisha Yearwood,trisha yearwood,Q3,Q3,0.0,0.0,1.0,0.0
+MT0001109401,Morcheeba,morcheeba,Q4,Q3,0.0,0.0,0.7672510938369603,0.23274890616303967
+MT0013236693,Meat Loaf,meat loaf,Q1,Q1,1.0,0.0,0.0,0.0
+MT0010617945,Elton John,elton john,Q1,Q1,1.0,0.0,0.0,0.0
+A003,Stevie Wonder,stevie wonder,Q3,Q3,0.0,0.0,1.0,0.0
+MT0008279825,Trace Adkins,trace adkins,Q3,Q3,0.0,0.0,0.9172202024579071,0.08277979754209289
+MT0002538335,Beenie Man,beenie man,Q1,Q1,1.0,0.0,0.0,0.0
+MT0002675791,Elvis Presley,elvis presley,Q4,Q4,0.20455386021833213,0.0,0.0,0.7954461397816679
+MT0026727455,Nicole Scherzinger,nicole scherzinger,Q1,Q1,1.0,0.0,0.0,0.0
+MT0011909571,The Beatles,the beatles,Q1,Q1,1.0,0.0,0.0,0.0
+MT0000225806,Elvis Presley,elvis presley,Q1,Q1,0.6907282847751474,0.0,0.2263803851368949,0.08289133008795778
+MT0000245808,Ray Charles,ray charles,Q1,Q1,1.0,0.0,0.0,0.0
+MT0002479795,RZA,rza,Q2,Q3,0.0,0.4094497212001118,0.5905502787998881,0.0
+MT0003280103,John Gorka,john gorka,Q4,Q3,0.0,0.0,1.0,0.0
+MT0013201347,Chuck Berry,chuck berry,Q1,Q1,1.0,0.0,0.0,0.0
+MT0005262725,Tom Waits,tom waits,Q3,Q3,0.0,0.0,1.0,0.0
+MT0026905937,T.G. Sheppard,t.g. sheppard,Q3,Q3,0.0,0.0,1.0,0.0
+MT0009220462,Charlie Poole & the North Carolina Ramblers,charlie poole & the north carolina ramblers,Q3,Q3,0.0,0.0,1.0,0.0
+MT0000151529,Merle Haggard ,merle haggard,Q3,Q3,0.0,0.0,1.0,0.0
+MT0003354468,Alan Jackson,alan jackson,Q4,Q4,0.0,0.0,0.0,1.0
+MT0003144898,Scissor Sisters,scissor sisters,Q1,Q1,1.0,0.0,0.0,0.0
+MT0002034238,Joss Stone,joss stone,Q1,Q1,0.781158930514564,0.0,0.21884106948543616,0.0
+MT0012035583,Brooks & Dunn,brooks & dunn,Q3,Q4,0.0,0.0,0.0,1.0
+MT0010487366,Slayer,slayer,Q2,Q2,0.0,1.0,0.0,0.0
+MT0000475876,jennifer lopez,jennifer lopez,Q1,Q1,1.0,0.0,0.0,0.0
+MT0007390015,Al Green,al green,Q1,Q3,0.0,0.0,0.5467831222159785,0.4532168777840216
+MT0001646256,David Sylvian,david sylvian,Q3,Q4,0.0,0.0,0.3715780548790094,0.6284219451209906
+MT0000119701,Bing Crosby,bing crosby,Q4,Q3,0.0635978285145359,0.0,0.9364021714854641,0.0
+MT0009360971,Megadeth,megadeth,Q2,Q2,0.0,1.0,0.0,0.0
+MT0008120072,Jimmy Reed,jimmy reed,Q3,Q3,0.0,0.0,1.0,0.0
+MT0011861922,james brown,james brown,Q1,Q1,1.0,0.0,0.0,0.0
+MT0002962258,Beastie Boys,beastie boys,Q1,Q1,0.9400564892927487,0.05994351070725136,0.0,0.0
+MT0000299291,Client,client,Q3,Q3,0.0,0.0,1.0,0.0
+MT0014665667,The Jordanaires,the jordanaires,Q3,Q4,0.0,0.0,0.0,1.0
+MT0000124779,PJ Harvey,pj harvey,Q3,Q3,0.0,0.0,1.0,0.0
+A011,The Beatles,the beatles,Q1,Q4,0.0,0.0,0.14154424325143117,0.8584557567485689
+MT0031693432,Ida Cox,ida cox,Q3,Q3,0.0,0.0,1.0,0.0
+MT0015665796,Hank  Williams,hank williams,Q3,Q3,0.0,0.0,1.0,0.0
+MT0006397809,Don Carlos,don carlos,Q3,Q1,1.0,0.0,0.0,0.0
+MT0005033429,The Kinks,the kinks,Q1,Q1,1.0,0.0,0.0,0.0
+MT0006159067,Floyd Jones,floyd jones,Q3,Q3,0.0,0.0,1.0,0.0
+MT0010305995,bob dylan,bob dylan,Q4,Q4,0.3184135770811567,0.0,0.0,0.6815864229188433
+MT0011821215,Glen Campbell,glen campbell,Q1,Q1,1.0,0.0,0.0,0.0
+MT0001335920,The Allman Brothers Band,the allman brothers band,Q1,Q1,0.8774363640063374,0.0,0.0,0.12256363599366257
+MT0003300388,Louis Armstrong,louis armstrong,Q3,Q3,0.0,0.0,1.0,0.0
+MT0026795261,Buddy Guy,buddy guy,Q1,Q1,1.0,0.0,0.0,0.0
+MT0010203716,Matisyahu,matisyahu,Q4,Q1,0.9284020513542285,0.0,0.0,0.0715979486457716
+MT0009741521,Sara Evans,sara evans,Q4,Q4,0.0,0.0,0.0,1.0
+MT0028798040,Megadeth,megadeth,Q2,Q2,0.0,1.0,0.0,0.0
+MT0006929157,Jay-Z,jay-z,Q2,Q2,0.0,1.0,0.0,0.0
+MT0003131435,Luther Vandross,luther vandross,Q1,Q3,0.06087981235296951,0.0,0.9391201876470304,0.0
+MT0009521580,Los Lonely Boys,los lonely boys,Q3,Q3,0.0,0.0,1.0,0.0
+MT0011800641,Willie Nelson,willie nelson,Q3,Q3,0.0,0.0,1.0,0.0
+MT0011558921,The Rolling Stones,the rolling stones,Q1,Q1,1.0,0.0,0.0,0.0
+MT0001972380,Dead Can Dance,dead can dance,Q3,Q3,0.0,0.0,1.0,0.0
+MT0008963540,Toby Keith,toby keith,Q3,Q3,0.0,0.0,1.0,0.0
+MT0010085729,Baby Bash,baby bash,Q1,Q1,1.0,0.0,0.0,0.0
+MT0000043184,Dolly Parton,dolly parton,Q3,Q3,0.0,0.0,1.0,0.0
+MT0002760912,Baxter,baxter,Q3,Q3,0.0,0.0,1.0,0.0
+MT0006164654,Richard & Mimi Fariï¿½a,richard & mimi farii¿1⁄2a,Q4,Q3,0.056064900597286665,0.0,0.9439350994027135,0.0
+MT0009378909,Aretha Franklin,aretha franklin,Q1,Q1,1.0,0.0,0.0,0.0
+MT0001305550,Bee Gees,bee gees,Q3,Q4,0.0,0.0,0.0,1.0
+A028,Godsmack,godsmack,Q2,Q2,0.0,1.0,0.0,0.0
+MT0006640142,Sizzla,sizzla,Q2,Q2,0.0,1.0,0.0,0.0
+MT0010741386,Emmylou Harris,emmylou harris,Q3,Q3,0.0,0.0,1.0,0.0
+MT0001265984,Elton John,elton john,Q3,Q3,0.0,0.0,0.5797729411560506,0.4202270588439495
+MT0013219857,Ida Cox,ida cox,Q3,Q3,0.0,0.0,1.0,0.0
+MT0011398970,The Belafonte Folk Singers,the belafonte folk singers,Q3,Q4,0.0,0.0,0.06571212874481794,0.9342878712551821
+MT0016770768,Led Zeppelin,led zeppelin,Q1,Q1,1.0,0.0,0.0,0.0
+MT0009075362,Mariah Carey,mariah carey,Q4,Q3,0.0,0.0,1.0,0.0
+MT0012930833,Eminem,eminem,Q2,Q2,0.478182954673088,0.521817045326912,0.0,0.0
+MT0000515256,Ella Fitzgerald,ella fitzgerald,Q3,Q3,0.06940015727627499,0.0,0.930599842723725,0.0
+MT0000901959,Common,common,Q4,Q4,0.0,0.0,0.11882314450629348,0.8811768554937065
+MT0011937271,Ella Fitzgerald,ella fitzgerald,Q3,Q4,0.0,0.0,0.4841846104285829,0.5158153895714171
+MT0010674530,DIDO,dido,Q3,Q3,0.0,0.0,1.0,0.0
+MT0034125967,Roger Miller,roger miller,Q1,Q1,1.0,0.0,0.0,0.0
+MT0003390733,Cherrelle,cherrelle,Q1,Q1,1.0,0.0,0.0,0.0
+MT0008147388,Slayer,slayer,Q2,Q2,0.0,1.0,0.0,0.0
+MT0006540794,Hank Ballard,hank ballard,Q1,Q1,1.0,0.0,0.0,0.0
+MT0001779167,Ozzy Osbourne,ozzy osbourne,Q2,Q2,0.0,1.0,0.0,0.0
+MT0028172888,Disharmonic Orchestra,disharmonic orchestra,Q2,Q2,0.0,1.0,0.0,0.0
+MT0007186714,Don Gibson,don gibson,Q4,Q3,0.0,0.0,0.8485350973158645,0.1514649026841355
+MT0002903697,Jimmy Buffett,jimmy buffett,Q4,Q3,0.0,0.0,1.0,0.0
+MT0012030591,Diana Ross,diana ross,Q1,Q1,1.0,0.0,0.0,0.0
+A001,Louis Armstrong,louis armstrong,Q4,Q3,0.0,0.0,1.0,0.0
+MT0004263301,Vince Gill,vince gill,Q3,Q3,0.0,0.0,0.6120437836575064,0.3879562163424935
+MT0034988131,Junior Walker & the All-Stars,junior walker & the all-stars,Q1,Q1,1.0,0.0,0.0,0.0
+MT0004711079,Dave Barbour & the Brazilians,dave barbour & the brazilians,Q1,Q1,1.0,0.0,0.0,0.0
+MT0014948707,Big Stan,big stan,Q2,Q2,0.0,1.0,0.0,0.0
+A080-92,Alesana,alesana,Q2,Q2,0.0,1.0,0.0,0.0
+MT0008493270,Laurie Anderson,laurie anderson,Q3,Q4,0.0,0.0,0.41646886127669097,0.5835311387233091
+MT0001193202,Megadeth,megadeth,Q2,Q2,0.0,1.0,0.0,0.0
+MT0003863509,Johnny Paycheck,johnny paycheck,Q3,Q3,0.0,0.0,1.0,0.0
+A005,Prince ,prince,Q1,Q1,1.0,0.0,0.0,0.0
+MT0001058887,Smokey Robinson,smokey robinson,Q4,Q1,1.0,0.0,0.0,0.0
+MT0004588191,Chuck Berry,chuck berry,Q1,Q1,1.0,0.0,0.0,0.0
+MT0032892262,Rihanna,rihanna,Q1,Q1,1.0,0.0,0.0,0.0
+MT0011594970,Ella Fitzgerald,ella fitzgerald,Q3,Q3,0.0,0.0,1.0,0.0
+MT0009153900,Bee Gees,bee gees,Q1,Q3,0.059547965536096266,0.0,0.9404520344639037,0.0
+MT0011095825,Cabaret Voltaire,cabaret voltaire,Q3,Q3,0.1312905980421447,0.0,0.5039284644788313,0.364780937479024
+MT0005592810,Teddy Pendergrass,teddy pendergrass,Q1,Q1,1.0,0.0,0.0,0.0
+MT0001608499,marilyn manson,marilyn manson,Q3,Q3,0.0,0.0,1.0,0.0
+MT0013186132,Chuck Berry,chuck berry,Q1,Q1,1.0,0.0,0.0,0.0
+MT0002371970,Joanna Newsom,joanna newsom,Q4,Q3,0.0,0.0,1.0,0.0
+MT0004485367,Neil Diamond,neil diamond,Q3,Q3,0.0,0.0,0.8902840578691207,0.10971594213087922
+MT0000031210,Billie Holiday,billie holiday,Q3,Q4,0.0,0.0,0.0,1.0
+MT0001321861,Young Jeezy,young jeezy,Q2,Q2,0.0,1.0,0.0,0.0
+MT0007067293,Erasure,erasure,Q1,Q1,1.0,0.0,0.0,0.0
+MT0000518591,Donna Summer,donna summer,Q1,Q1,1.0,0.0,0.0,0.0
+MT0013280170,BIG BILL BROONZY,big bill broonzy,Q4,Q3,0.0,0.0,1.0,0.0
+MT0009904717,Keyshia Cole,keyshia cole,Q1,Q1,1.0,0.0,0.0,0.0
+MT0014664637,Jimmy Buffett,jimmy buffett,Q1,Q1,0.9152497972072486,0.08475020279275135,0.0,0.0
+MT0004692317,Bee Gees,bee gees,Q1,Q1,0.5432707059604704,0.0,0.0,0.45672929403952944
+MT0001891260,Tom Waits,tom waits,Q3,Q3,0.0,0.0,1.0,0.0
+MT0005478759,Enrique Iglesias,enrique iglesias,Q1,Q1,1.0,0.0,0.0,0.0
+MT0010368848,Jimmy Buffett,jimmy buffett,Q1,Q1,1.0,0.0,0.0,0.0
+MT0001583214,Seether,seether,Q2,Q3,0.0,0.05402672385262524,0.9459732761473747,0.0
+MT0012005920,Dolly Parton,dolly parton,Q1,Q1,1.0,0.0,0.0,0.0
+MT0001137053,Joe Jackson,joe jackson,Q3,Q4,0.0,0.0,0.19507624001458815,0.8049237599854119
+MT0000889229,Elvis Costello,elvis costello,Q3,Q3,0.0,0.0,1.0,0.0
+MT0000526867,The Cure,the cure,Q3,Q3,0.0,0.0,1.0,0.0
+MT0018029465,Miley Cyrus,miley cyrus,Q1,Q1,1.0,0.0,0.0,0.0
+MT0001193971,Travis Tritt,travis tritt,Q3,Q3,0.0,0.0,1.0,0.0
+MT0007147603,Buddy Guy,buddy guy,Q1,Q1,1.0,0.0,0.0,0.0
+MT0001195535,Willie Nelson,willie nelson,Q4,Q3,0.0,0.0,1.0,0.0
+MT0009495280,Neil Diamond,neil diamond,Q3,Q3,0.0,0.0,1.0,0.0
+MT0014845647,Ministry,ministry,Q2,Q2,0.0,1.0,0.0,0.0
+MT0029065626,Elton John,elton john,Q1,Q1,1.0,0.0,0.0,0.0
+MT0015028144,Stacie Orrico,stacie orrico,Q1,Q1,1.0,0.0,0.0,0.0
+MT0009368615,Doug Sahm,doug sahm,Q3,Q3,0.0,0.0,1.0,0.0
+MT0001972829,Bonnie Raitt,bonnie raitt,Q3,Q3,0.0,0.0,1.0,0.0
+MT0004028719,GRANDMASTER FLASH,grandmaster flash,Q2,Q2,0.49469061932050123,0.5053093806794987,0.0,0.0
+MT0009213083,Akon,akon,Q1,Q1,1.0,0.0,0.0,0.0
+MT0020034314,Killswitch Engage,killswitch engage,Q2,Q2,0.0,1.0,0.0,0.0
+MT0000214287,Merle Haggard,merle haggard,Q3,Q3,0.0,0.0,1.0,0.0
+MT0007730975,Air,air,Q3,Q4,0.34702159878959266,0.0,0.0,0.6529784012104074
+MT0012988776,CONWAY TWITTY,conway twitty,Q3,Q3,0.0,0.0,1.0,0.0
+MT0009117202,Buddah,buddah,Q2,Q2,0.0,1.0,0.0,0.0
+MT0018450519,Lloyd,lloyd,Q1,Q1,1.0,0.0,0.0,0.0
+MT0011862487,Asleep at the Wheel,asleep at the wheel,Q4,Q1,0.8460783304146594,0.0,0.0,0.15392166958534048
+MT0009300582,Bjï¿½rk,bji¿1⁄2rk,Q3,Q3,0.0,0.0,1.0,0.0
+MT0008813309,The Isley Brothers,the isley brothers,Q1,Q1,1.0,0.0,0.0,0.0
+MT0009233872,Barenaked  Ladies,barenaked ladies,Q1,Q1,0.5660994239376002,0.0,0.0,0.4339005760623999
+MT0004850406,George Strait,george strait,Q4,Q1,0.4665784320490055,0.0,0.45853509273137477,0.0748864752196197
+MT0006514225,Bruce Springsteen,bruce springsteen,Q1,Q4,0.41589312350294744,0.0,0.0,0.5841068764970526
+MT0034694413,Jerry's Kids,jerry's kids,Q2,Q2,0.0,1.0,0.0,0.0
+MT0012863101,Billy Joel,billy joel,Q1,Q1,1.0,0.0,0.0,0.0
+MT0011961925,RANDY TRAVIS,randy travis,Q3,Q3,0.0,0.0,0.8111689716988231,0.1888310283011769
+MT0000128573,Bing Crosby,bing crosby,Q1,Q4,0.0,0.0,0.0,1.0
+MT0012862507,Willie Nelson,willie nelson,Q4,Q1,0.9306076964283261,0.0,0.0,0.06939230357167395
+MT0001062700,Linda Ronstadt,linda ronstadt,Q3,Q3,0.0,0.0,1.0,0.0
+MT0002634024,Ken Boothe,ken boothe,Q3,Q3,0.0,0.0,1.0,0.0

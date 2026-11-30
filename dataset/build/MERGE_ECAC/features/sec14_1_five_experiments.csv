@@ -1,0 +1,6 @@
+Experiência,Condição A,Condição B,Score A (F1 ± DP | Acc),Score B (F1 ± DP | Acc),Δ F1 (B − A),Hiperparâmetros,Mantido?
+E1 · Protocolo (sec. 8),Stratified 5-fold (sec. 7.2),Artist-disjoint 5-fold (SGKF),0.3142 ± 0.0371 | 0.3906,0.3219 ± 0.0165 | 0.4114,+0.0077,"A: k=[3,1,1,1,1] | B: k=[5,5,1,1,3]","Sim (B: artist-disjoint, por princípio)"
+E2 · Pré-processamento (sec. 9),"Raw (mediana, sem scaling)",Limpo + imp. coluna + scaling*,0.3219 ± 0.0165 | 0.4114,0.3591 ± 0.0524 | 0.4940,+0.0372,"A: k=[5,5,1,1,3] | B: k=[21,7,11,17,19]",Sim (B; limpeza Δ=−0.0041 mantida por validade)
+"E3 · Representação (sec. 12, linhas)",both | lda (d=3) [2.ª melhor],learned | lda (d=3) [melhor],0.7209 ± 0.0222 | 0.7809,0.7237 ± 0.0300 | 0.7777,+0.0028,"A: k=[21, 9, 3, 1, 13] | B: k=[7, 1, 1, 7, 1]",Sim (B: learned; +0.0924 vs. engineered)
+"E4 · Tratamento (sec. 12, colunas)",learned | pca (d=16) [2.º melhor],learned | lda (d=3) [melhor],0.6642 ± 0.0341 | 0.7733,0.7237 ± 0.0300 | 0.7777,+0.0595,"A: k=[9, 5, 3, 5, 3] | B: k=[7, 1, 1, 7, 1]","Sim (B: LDA regularizado, d=3)"
+E5 · Balanceamento (sec. 13),Sem tratamento (learned | lda),Ajuste de priors (melhor remédio),0.7237 ± 0.0300 | 0.7777,0.7165 ± 0.0262 | 0.7689,-0.0073,"A: k=[7, 1, 1, 7, 1] | B: k=[25, 1, 1, 31, 29]",Não (mantém A: sem tratamento; SMOTE=−0.0315)

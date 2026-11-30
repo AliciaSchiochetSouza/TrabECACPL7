@@ -1,0 +1,21 @@
+{
+  "n_train": 913,
+  "n_test": 409,
+  "n_features": 1664,
+  "best_params": {
+    "k": 13,
+    "weights": "distance",
+    "metric": "manhattan"
+  },
+  "cv_913_f1_mean": 0.7421822100893966,
+  "cv_913_f1_std": 0.026027747427284878,
+  "cv_913_acc_mean": 0.7951900558457935,
+  "cv_913_acc_std": 0.02980985823228968,
+  "test_f1_macro": 0.7378941881383463,
+  "test_accuracy": 0.8190709046454768,
+  "timings_sec": {
+    "cv_grid": 5.113,
+    "refit": 1.0866,
+    "predict_test": 0.0327
+  }
+}
